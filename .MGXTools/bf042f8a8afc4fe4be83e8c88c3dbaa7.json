@@ -1,0 +1,54 @@
+{
+    "tabs": {
+        "00": {
+            "tab_id": "00",
+            "cwd": "/workspace/agrovision-backend",
+            "observer": {
+                "block": "Terminal",
+                "uuid": "77f43e9b-be7b-4fa7-a8b6-eb55149d36b7",
+                "enable_llm_stream": false,
+                "callback_url": ""
+            },
+            "shell_command": [
+                "bash"
+            ],
+            "command_terminator": "\n"
+        },
+        "01": {
+            "tab_id": "01",
+            "cwd": "/workspace/agrovision-backend",
+            "observer": {
+                "block": "Terminal",
+                "uuid": "f4f2f5e6-aaf1-453a-8c48-666d32ce7f60",
+                "enable_llm_stream": false,
+                "callback_url": ""
+            },
+            "shell_command": [
+                "bash"
+            ],
+            "command_terminator": "\n"
+        },
+        "02": {
+            "tab_id": "02",
+            "cwd": "/workspace/agrovision-backend",
+            "observer": {
+                "block": "Terminal",
+                "uuid": "8d3974f2-9cbd-4b2d-b020-2c4cb28b67de",
+                "enable_llm_stream": false,
+                "callback_url": ""
+            },
+            "shell_command": [
+                "bash"
+            ],
+            "command_terminator": "\n"
+        }
+    },
+    "current_tab_id": "02",
+    "forbidden_commands": {
+        "run preview": "Use Deployer.deploy_to_public instead.",
+        "serve ": "Use Deployer.deploy_to_public instead.",
+        "python -m http.server": "Use python -u -m http.server port_number instead."
+    },
+    "timeout": 300.0,
+    "working_dir": "/workspace"
+}
