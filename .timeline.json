@@ -1,5 +1,5 @@
 {
-  "timeline_index": 109,
+  "timeline_index": 119,
   "planner": {},
   "gallery_last_file": {},
   "timeline_status": {
@@ -111,9 +111,24 @@
     "106": 1,
     "107": 1,
     "108": 1,
-    "109": 1
+    "109": 1,
+    "110": 1,
+    "111": 1,
+    "112": 1,
+    "113": 1,
+    "114": 1,
+    "115": 0,
+    "116": 1,
+    "117": 1,
+    "118": 1,
+    "119": 1
   },
   "preview_servers": {},
-  "preview_server": null,
+  "preview_server": {
+    "project_dir": "/workspace/shadcn-ui",
+    "status": "initializing",
+    "config_path": ".mgx/config.yaml",
+    "timeline_index": 112
+  },
   "last_build_failed": false
 }

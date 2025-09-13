@@ -44,7 +44,7 @@
         },
         "03": {
             "tab_id": "03",
-            "cwd": "/workspace/agrovision-backend",
+            "cwd": "/workspace/shadcn-ui",
             "observer": {
                 "block": "Terminal",
                 "uuid": "2d80ce13-0faf-4bc2-b51b-a92acddaf7bc",
